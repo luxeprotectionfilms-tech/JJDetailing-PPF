@@ -1,0 +1,12 @@
+name: jjdetailing-luxe
+region: sfo
+static_sites:
+  - name: jjdetailing-luxe
+    source_dir: public
+    github:
+      repo: luxeprotectionfilms-tech/JJDetailing-PPF
+      branch: main
+      deploy_on_push: true
+domains:
+  - domain: jjdetailing.luxeprotectionfilms.com
+    type: PRIMARY

@@ -1,0 +1,1522 @@
+{
+ "version": "2026-12-18",
+ "source": "https://luxeprotectionfilms.com/pages/digital-color-deck",
+ "maintainedBy": "LUXE Protection Films",
+ "note": "Canonical LUXE Color Series dataset, names synced to the LUXE Digital Color Deck (2026 Edition, read 18 Dec 2026: 185 finishes). 'tint' is a solid-color placeholder shown only while the sprite image loads; the sprite is the authoritative visual. Colors marked 'pending' have no swatch photo published yet.",
+ "swatch": {
+  "type": "sprite",
+  "base": "https://cdn.shopify.com/s/files/1/0948/0300/1632/files/",
+  "files": [
+   "luxe-deck-sprite-1.jpg",
+   "luxe-deck-sprite-2.jpg",
+   "luxe-deck-sprite-3.jpg",
+   "luxe-deck-sprite-4.jpg",
+   "luxe-deck-sprite-5.jpg"
+  ],
+  "grid": {
+   "cols": 6,
+   "rows": 6
+  },
+  "backgroundSize": "600% 600%"
+ },
+ "categories": [
+  "Gloss",
+  "Metallic",
+  "Satin & Matte",
+  "Liquid Metal",
+  "Specialty",
+  "Glow"
+ ],
+ "colors": [
+  {
+   "name": "Heritage Orange",
+   "tpu": "TPU-2356",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 0%",
+   "tint": "#F26B1F"
+  },
+  {
+   "name": "Turbo Lava",
+   "tpu": "TPU-2325",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 0%",
+   "tint": "#C4351B"
+  },
+  {
+   "name": "Tiffany",
+   "tpu": "TPU-2318",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 0%",
+   "tint": "#6FD9CF"
+  },
+  {
+   "name": "Acid Green",
+   "tpu": "TPU-142",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 0%",
+   "tint": "#9ED11B"
+  },
+  {
+   "name": "Joker Green",
+   "tpu": "TPU-2355",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 0%",
+   "tint": "#2E9E4B"
+  },
+  {
+   "name": "Porsche Aventurine Green",
+   "tpu": "TPU-116",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 0%",
+   "tint": "#24483C"
+  },
+  {
+   "name": "Viper Green",
+   "tpu": "TPU-6010",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 20%",
+   "tint": "#1F7A3D"
+  },
+  {
+   "name": "Matcha Green",
+   "tpu": "TPU-2136",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 20%",
+   "tint": "#8E8A78"
+  },
+  {
+   "name": "Overland Green",
+   "tpu": "TPU-2312",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 20%",
+   "tint": "#4C5D42"
+  },
+  {
+   "name": "Olive Green",
+   "tpu": "TPU-2120",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 20%",
+   "tint": "#6B7233"
+  },
+  {
+   "name": "Parrot Green",
+   "tpu": "TPU-6026",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 20%",
+   "tint": "#37A55B"
+  },
+  {
+   "name": "Endless Mountain Green",
+   "tpu": "TPU-118",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 20%",
+   "tint": "#2C4A3A"
+  },
+  {
+   "name": "Autobahn Blue",
+   "tpu": "TPU-6208",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 40%",
+   "tint": "#1B4A8F"
+  },
+  {
+   "name": "Polaris Australis Blue",
+   "tpu": "TPU-100",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 40%",
+   "tint": "#2E6FB7"
+  },
+  {
+   "name": "Glacier Drift",
+   "tpu": "TPU-2132",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 40%",
+   "tint": "#A9C6DA"
+  },
+  {
+   "name": "Laguna Blue",
+   "tpu": "TPU-2129",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 40%",
+   "tint": "#24476E"
+  },
+  {
+   "name": "Miami Blue",
+   "tpu": "TPU-2306",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 40%",
+   "tint": "#0E8FC4"
+  },
+  {
+   "name": "Sapphire Speed",
+   "tpu": "TPU-2368",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 40%",
+   "tint": "#123E7A"
+  },
+  {
+   "name": "Rayal Indigo",
+   "tpu": "TPU-097",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 60%",
+   "tint": "#2B2F72"
+  },
+  {
+   "name": "Tanzantie Blue",
+   "tpu": "TPU-101",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 60%",
+   "tint": "#1C3B7A"
+  },
+  {
+   "name": "Blue Crystal Black",
+   "tpu": "TPU-112",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 60%",
+   "tint": "#121A2A"
+  },
+  {
+   "name": "Sky Mirror Pink",
+   "tpu": "TPU-2364",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 60%",
+   "tint": "#E3A6BE"
+  },
+  {
+   "name": "Passion Pink",
+   "tpu": "TPU-107",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 60%",
+   "tint": "#D4386E"
+  },
+  {
+   "name": "OOLONG Milk Tea Pink",
+   "tpu": "TPU-141",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 60%",
+   "tint": "#D7A99A"
+  },
+  {
+   "name": "Glossy Crystal Ferrari Red",
+   "tpu": "TPU-2102",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 80%",
+   "tint": "#C4141B"
+  },
+  {
+   "name": "Brilliant Magenta",
+   "tpu": "TPU-2332",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 80%",
+   "tint": "#C0186E"
+  },
+  {
+   "name": "Crimson",
+   "tpu": "TPU-099",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 80%",
+   "tint": "#98121F"
+  },
+  {
+   "name": "Mist Grey Purple",
+   "tpu": "TPU-143",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 80%",
+   "tint": "#8A8394"
+  },
+  {
+   "name": "Concours Violet Purple",
+   "tpu": "TPU-152",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 80%",
+   "tint": "#6B5A9E"
+  },
+  {
+   "name": "Radiant Purple",
+   "tpu": "TPU-148",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 80%",
+   "tint": "#7B2CA8"
+  },
+  {
+   "name": "Grey Violet",
+   "tpu": "TPU-131",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "0% 100%",
+   "tint": "#6E6878"
+  },
+  {
+   "name": "Mist Purple",
+   "tpu": "TPU-155",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "20% 100%",
+   "tint": "#9A8FAE"
+  },
+  {
+   "name": "Pit Lane Magenta",
+   "tpu": "TPU-2334",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "40% 100%",
+   "tint": "#B31A6B"
+  },
+  {
+   "name": "Purple Pinot Noir",
+   "tpu": "TPU-7408",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "60% 100%",
+   "tint": "#3B1830"
+  },
+  {
+   "name": "Golden Champagne",
+   "tpu": "TPU-095",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "80% 100%",
+   "tint": "#D8BE86"
+  },
+  {
+   "name": "Dakar Sand",
+   "tpu": "TPU-2362",
+   "category": "Gloss",
+   "sprite": 1,
+   "pos": "100% 100%",
+   "tint": "#C7B187"
+  },
+  {
+   "name": "Maple Leaf Yellow",
+   "tpu": "TPU-6024",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 0%",
+   "tint": "#E8A81C"
+  },
+  {
+   "name": "Sunflower Yellow",
+   "tpu": "TPU-2323",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 0%",
+   "tint": "#EFC21C"
+  },
+  {
+   "name": "Diamond Aurora Green",
+   "tpu": "TPU-092",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 0%",
+   "tint": "#7FC8A0"
+  },
+  {
+   "name": "Cat’s eye Opal Green",
+   "tpu": "TPU-133",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 0%",
+   "tint": "#86BFA6"
+  },
+  {
+   "name": "Green Galaxy",
+   "tpu": "TPU-134",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 0%",
+   "tint": "#1E5E3F"
+  },
+  {
+   "name": "Diamond Laser White",
+   "tpu": "TPU-9001",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 0%",
+   "tint": "#EDEDE8"
+  },
+  {
+   "name": "Diamond Laser Sliver",
+   "tpu": "TPU-9002",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 20%",
+   "tint": "#C8CCCE"
+  },
+  {
+   "name": "Galaxy Black",
+   "tpu": "TPU-9004",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 20%",
+   "tint": "#17171B"
+  },
+  {
+   "name": "Rainbow Emerald",
+   "tpu": "TPU-4111",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 20%",
+   "tint": "#1E8A6E"
+  },
+  {
+   "name": "Shimmering Blaze",
+   "tpu": "TPU-2999",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 20%",
+   "tint": "#B7301C"
+  },
+  {
+   "name": "Diamond Crystal White Blue",
+   "tpu": "TPU-2003",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 20%",
+   "tint": "#DCE6EC"
+  },
+  {
+   "name": "Glitter Gold Diamond",
+   "tpu": "TPU-1900",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 20%",
+   "tint": "#D9B44A"
+  },
+  {
+   "name": "Glitter Blue Diamond",
+   "tpu": "TPU-1901",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 40%",
+   "tint": "#4E7FC1"
+  },
+  {
+   "name": "Glossy Aurora White",
+   "tpu": "TPU-8002",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 40%",
+   "tint": "#F2F1EC"
+  },
+  {
+   "name": "Diamond Crystal White",
+   "tpu": "TPU-2001",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 40%",
+   "tint": "#EFEEE9"
+  },
+  {
+   "name": "Piano White",
+   "tpu": "TPU-2138",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 40%",
+   "tint": "#F5F5F2"
+  },
+  {
+   "name": "Aurora White",
+   "tpu": "TPU-8001",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 40%",
+   "tint": "#F0EFEA"
+  },
+  {
+   "name": "GT Silver",
+   "tpu": "TPU-127",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 40%",
+   "tint": "#B9BDC0"
+  },
+  {
+   "name": "Silver Fox Gray",
+   "tpu": "TPU-088",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 60%",
+   "tint": "#9EA3A6"
+  },
+  {
+   "name": "Volcanic Ash",
+   "tpu": "TPU-2113",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 60%",
+   "tint": "#4A4A4C"
+  },
+  {
+   "name": "Soapstone Gray",
+   "tpu": "TPU-098",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 60%",
+   "tint": "#8C8F8C"
+  },
+  {
+   "name": "Porsche Grey",
+   "tpu": "TPU-2206",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 60%",
+   "tint": "#6E7276"
+  },
+  {
+   "name": "Brooklyn Gray",
+   "tpu": "TPU-089",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 60%",
+   "tint": "#7C8085"
+  },
+  {
+   "name": "Cement Grey",
+   "tpu": "TPU-2352",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 60%",
+   "tint": "#9A9A96"
+  },
+  {
+   "name": "Nardo Circuit Gray",
+   "tpu": "TPU-2114",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 80%",
+   "tint": "#9A9C9B"
+  },
+  {
+   "name": "Bernina Grey",
+   "tpu": "TPU-108",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 80%",
+   "tint": "#75797E"
+  },
+  {
+   "name": "Graphite Gray",
+   "tpu": "TPU-102",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 80%",
+   "tint": "#4C4F53"
+  },
+  {
+   "name": "Meteorite Grey",
+   "tpu": "TPU-5003",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 80%",
+   "tint": "#56585C"
+  },
+  {
+   "name": "AMG Ash Grey",
+   "tpu": "TPU-7401",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 80%",
+   "tint": "#7A7D80"
+  },
+  {
+   "name": "Mysterious Grey",
+   "tpu": "TPU-5002",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 80%",
+   "tint": "#5E6165"
+  },
+  {
+   "name": "Pepper White",
+   "tpu": "TPU-2357",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "0% 100%",
+   "tint": "#E6E4DC"
+  },
+  {
+   "name": "Touring Khaki",
+   "tpu": "TPU-2121",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "20% 100%",
+   "tint": "#8A8266"
+  },
+  {
+   "name": "Santorini Black",
+   "tpu": "TPU-093",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "40% 100%",
+   "tint": "#14161A"
+  },
+  {
+   "name": "Diamond Crystal Black",
+   "tpu": "TPU-2000",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "60% 100%",
+   "tint": "#101216"
+  },
+  {
+   "name": "Glossy Black",
+   "tpu": "TPU-5201",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "80% 100%",
+   "tint": "#0C0C0E"
+  },
+  {
+   "name": "Double Zero Black",
+   "tpu": "TPU-2128",
+   "category": "Gloss",
+   "sprite": 2,
+   "pos": "100% 100%",
+   "tint": "#0A0A0C"
+  },
+  {
+   "name": "Ibiza Sunset",
+   "tpu": "TPU-135",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "0% 0%",
+   "tint": "#E2701F"
+  },
+  {
+   "name": "Lake Blue Pink",
+   "tpu": "TPU-215",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "20% 0%",
+   "tint": "#86A8C4"
+  },
+  {
+   "name": "Starry Grey Wraith",
+   "tpu": "TPU-213",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "40% 0%",
+   "tint": "#6A6E74"
+  },
+  {
+   "name": "Starry Sky Pink",
+   "tpu": "TPU-209",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "60% 0%",
+   "tint": "#D9A2B4"
+  },
+  {
+   "name": "Green Diamond",
+   "tpu": "TPU-1903",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "80% 0%",
+   "tint": "#2F9E62"
+  },
+  {
+   "name": "Red Diamond",
+   "tpu": "TPU-1904",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "100% 0%",
+   "tint": "#B81C29"
+  },
+  {
+   "name": "Diamond Crystal White Gold",
+   "tpu": "TPU-2002",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "0% 20%",
+   "tint": "#E6DCC2"
+  },
+  {
+   "name": "Glossy White",
+   "tpu": "TPU-5202",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "20% 20%",
+   "tint": "#F7F7F5"
+  },
+  {
+   "name": "Midsummer Purple",
+   "tpu": "TPU-087",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "40% 20%",
+   "tint": "#5B3A86"
+  },
+  {
+   "name": "Amethyst",
+   "tpu": "TPU-206",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "60% 20%",
+   "tint": "#7A4FA3"
+  },
+  {
+   "name": "Royal Amethyst",
+   "tpu": "TPU-150",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "80% 20%",
+   "tint": "#4A3F9E"
+  },
+  {
+   "name": "Eve Purple",
+   "tpu": "TPU-086",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "100% 20%",
+   "tint": "#6A3E8E"
+  },
+  {
+   "name": "Hardlin Green",
+   "tpu": "TPU-202",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "0% 40%",
+   "tint": "#2F7A45"
+  },
+  {
+   "name": "Ryan Green",
+   "tpu": "TPU-154",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "20% 40%",
+   "tint": "#3F8A52"
+  },
+  {
+   "name": "Technical Yellow",
+   "tpu": "TPU-3005",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "40% 40%",
+   "tint": "#E4CE3A"
+  },
+  {
+   "name": "Racing Green",
+   "tpu": "TPU-212",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "60% 40%",
+   "tint": "#17462B"
+  },
+  {
+   "name": "Lime Launch",
+   "tpu": "TPU-3001",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "80% 40%",
+   "tint": "#7FA33A"
+  },
+  {
+   "name": "Crystal Army Green",
+   "tpu": "TPU-210",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "100% 40%",
+   "tint": "#5A6A42"
+  },
+  {
+   "name": "Boy Blue",
+   "tpu": "TPU-208",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "0% 60%",
+   "tint": "#4C86C4"
+  },
+  {
+   "name": "Neptune Blue",
+   "tpu": "TPU-2338",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "20% 60%",
+   "tint": "#1F5F9E"
+  },
+  {
+   "name": "Akha Gold",
+   "tpu": "TPU-211",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "40% 60%",
+   "tint": "#C79A2A"
+  },
+  {
+   "name": "Paint Chocolate",
+   "tpu": "TPU-204",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "60% 60%",
+   "tint": "#4A342A"
+  },
+  {
+   "name": "Tourmaline Gray",
+   "tpu": "TPU-205",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "80% 60%",
+   "tint": "#6A6E70"
+  },
+  {
+   "name": "Gloss Blue Gold Color Shifting",
+   "tpu": "TPU-3038",
+   "category": "Gloss",
+   "sprite": 3,
+   "pos": "100% 60%",
+   "tint": "#3E6E8E"
+  },
+  {
+   "name": "Metallic Glossy Benz Blackish Green",
+   "tpu": "TPU-6038",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "0% 80%",
+   "tint": "#2A3A32"
+  },
+  {
+   "name": "Metallic Glacier Blue",
+   "tpu": "TPU-090",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "20% 80%",
+   "tint": "#7FA6C4"
+  },
+  {
+   "name": "Metallic Fog Blue",
+   "tpu": "TPU-091",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "40% 80%",
+   "tint": "#8C9EAE"
+  },
+  {
+   "name": "Rouge Pearl Pink",
+   "tpu": "TPU-094",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "60% 80%",
+   "tint": "#D48A9E"
+  },
+  {
+   "name": "Soft Salmon",
+   "tpu": "TPU-2367",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "80% 80%",
+   "tint": "#E4B4C0"
+  },
+  {
+   "name": "Le Mans Purple",
+   "tpu": "TPU-6118",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "100% 80%",
+   "tint": "#3A2450"
+  },
+  {
+   "name": "Fancy Galactic Sparkling Chameleon",
+   "tpu": "TPU-8811",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "0% 100%",
+   "tint": "#6A4E8E"
+  },
+  {
+   "name": "Metallic Navy",
+   "tpu": "TPU-8812",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "20% 100%",
+   "tint": "#4E6A8E"
+  },
+  {
+   "name": "Galactic Madeira Red Chameleon",
+   "tpu": "TPU-8814",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "40% 100%",
+   "tint": "#8E2A3A"
+  },
+  {
+   "name": "Chicane Gray",
+   "tpu": "TPU-3017",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "60% 100%",
+   "tint": "#6E6A66"
+  },
+  {
+   "name": "Magic Candy Flip Grey Blue",
+   "tpu": "TPU-3012",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "80% 100%",
+   "tint": "#6A7A8E"
+  },
+  {
+   "name": "Magic Candy Flip Grey Purple",
+   "tpu": "TPU-3026",
+   "category": "Metallic",
+   "sprite": 3,
+   "pos": "100% 100%",
+   "tint": "#7A6A86"
+  },
+  {
+   "name": "Magic Candy Flip Grey Green",
+   "tpu": "TPU-3028",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "0% 0%",
+   "tint": "#6A7A6E"
+  },
+  {
+   "name": "Magic Candy Flip Silver Purple",
+   "tpu": "TPU-3042",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "20% 0%",
+   "tint": "#9A92A6"
+  },
+  {
+   "name": "Magic Candy Color Flip Rouge Pink",
+   "tpu": "TPU-3041",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "40% 0%",
+   "tint": "#B4708A"
+  },
+  {
+   "name": "Pearl Bloom Pink",
+   "tpu": "TPU-123",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "60% 0%",
+   "tint": "#E0AEBA"
+  },
+  {
+   "name": "Gold White Pearlescent",
+   "tpu": "TPU-1001",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "80% 0%",
+   "tint": "#E8DCC2"
+  },
+  {
+   "name": "Light Blue Pearl",
+   "tpu": "TPU-1003",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "100% 0%",
+   "tint": "#B4CCDE"
+  },
+  {
+   "name": "Cream Red White Pearlescent",
+   "tpu": "TPU-1004",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "0% 20%",
+   "tint": "#E4C2BE"
+  },
+  {
+   "name": "Metallic Glossy White",
+   "tpu": "TPU-6023",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "20% 20%",
+   "tint": "#E8E8E4"
+  },
+  {
+   "name": "Coffee Beige Metallic",
+   "tpu": "TPU-121",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "40% 20%",
+   "tint": "#A8927A"
+  },
+  {
+   "name": "Metallic Glossy Chrome Black",
+   "tpu": "TPU-6033",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "60% 20%",
+   "tint": "#2A2C30"
+  },
+  {
+   "name": "Paint Pearl Grape Purple",
+   "tpu": "TPU-201",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "80% 20%",
+   "tint": "#5A3A66"
+  },
+  {
+   "name": "Metallic Amethyst",
+   "tpu": "TPU-203",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "100% 20%",
+   "tint": "#7A5A9E"
+  },
+  {
+   "name": "Metallic Dark Green",
+   "tpu": "TPU-085",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "0% 40%",
+   "tint": "#2E4A3A"
+  },
+  {
+   "name": "Paint Metallic Soul Red",
+   "tpu": "TPU-6107",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "20% 40%",
+   "tint": "#9E1C24"
+  },
+  {
+   "name": "Satin Metallic Glossy Orange",
+   "tpu": "TPU-6011",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "40% 40%",
+   "tint": "#C4661F"
+  },
+  {
+   "name": "Satin metallic Glossy Blackish Green",
+   "tpu": "TPU-6025",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "60% 40%",
+   "tint": "#2C3A32"
+  },
+  {
+   "name": "Satin Seaweed",
+   "tpu": "TPU-5008",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "80% 40%",
+   "tint": "#48544A"
+  },
+  {
+   "name": "Trackside Green",
+   "tpu": "TPU-7414",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "100% 40%",
+   "tint": "#24382C"
+  },
+  {
+   "name": "Blue Royalty",
+   "tpu": "TPU-6019",
+   "category": "Metallic",
+   "sprite": 4,
+   "pos": "0% 60%",
+   "tint": "#3A4A6E"
+  },
+  {
+   "name": "Satin Racing Blue",
+   "tpu": "TPU-5006",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "20% 60%",
+   "tint": "#2A4A7A"
+  },
+  {
+   "name": "Satin Metallic Glossy Ice Berry",
+   "tpu": "TPU-6027",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "40% 60%",
+   "tint": "#7A8EA6"
+  },
+  {
+   "name": "Satin Ice Berry",
+   "tpu": "TPU-5004",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "60% 60%",
+   "tint": "#8E9EAE"
+  },
+  {
+   "name": "Satin Metallic Glossy Black Rose",
+   "tpu": "TPU-6009",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "80% 60%",
+   "tint": "#4A3038"
+  },
+  {
+   "name": "Tantalum Purple",
+   "tpu": "TPU-3033",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "100% 60%",
+   "tint": "#4A3B57"
+  },
+  {
+   "name": "Ultra Matte Black Purple",
+   "tpu": "TPU-7413",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "0% 80%",
+   "tint": "#2A2230"
+  },
+  {
+   "name": "Satin Metallic Glossy Champagne",
+   "tpu": "TPU-6029",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "20% 80%",
+   "tint": "#C4B08E"
+  },
+  {
+   "name": "SATIN Rose Gold",
+   "tpu": "TPU-5005",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "40% 80%",
+   "tint": "#C49A8A"
+  },
+  {
+   "name": "White Satin",
+   "tpu": "TPU-1100",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "60% 80%",
+   "tint": "#E4E4E0"
+  },
+  {
+   "name": "Satin Metallic Glossy Coal Grey",
+   "tpu": "TPU-6034",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "80% 80%",
+   "tint": "#4E5054"
+  },
+  {
+   "name": "Matte Lead Ink Gray",
+   "tpu": "TPU-096",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "100% 80%",
+   "tint": "#56585A"
+  },
+  {
+   "name": "Desert Ivory",
+   "tpu": "TPU-5509",
+   "category": "Gloss",
+   "sprite": 4,
+   "pos": "0% 100%",
+   "tint": "#E3D9C2"
+  },
+  {
+   "name": "Satin Metallic Glossy Black",
+   "tpu": "TPU-6012",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "20% 100%",
+   "tint": "#22242A"
+  },
+  {
+   "name": "Double Zero Matte Black",
+   "tpu": "TPU-5101",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "40% 100%",
+   "tint": "#101013"
+  },
+  {
+   "name": "Satin Metallic White",
+   "tpu": "TPU-7006",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "60% 100%",
+   "tint": "#DEDEDA"
+  },
+  {
+   "name": "Matte Dark Silver",
+   "tpu": "TPU-5099",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "80% 100%",
+   "tint": "#8A8E90"
+  },
+  {
+   "name": "Matte Purple Mist Silver",
+   "tpu": "TPU-4998",
+   "category": "Satin & Matte",
+   "sprite": 4,
+   "pos": "100% 100%",
+   "tint": "#9A94A0"
+  },
+  {
+   "name": "After Dark Blue",
+   "tpu": "TPU-7407",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "0% 0%",
+   "tint": "#22283A"
+  },
+  {
+   "name": "Matte Light Black",
+   "tpu": "TPU-5111",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "20% 0%",
+   "tint": "#2E3034"
+  },
+  {
+   "name": "Satin Graphite",
+   "tpu": "TPU-5009",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "40% 0%",
+   "tint": "#90928F"
+  },
+  {
+   "name": "Matte Deep Grey",
+   "tpu": "TPU-4996",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "60% 0%",
+   "tint": "#4A4C4E"
+  },
+  {
+   "name": "Satin Blue Gold Color Shifting",
+   "tpu": "TPU-5010",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "80% 0%",
+   "tint": "#3E5A6E"
+  },
+  {
+   "name": "Satin Grey Gold",
+   "tpu": "TPU-5103",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "100% 0%",
+   "tint": "#8E8670"
+  },
+  {
+   "name": "Satin Cherry",
+   "tpu": "TPU-6206",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "0% 20%",
+   "tint": "#7E1A22"
+  },
+  {
+   "name": "Dyno Grape",
+   "tpu": "TPU-6210",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "20% 20%",
+   "tint": "#6A4A8E"
+  },
+  {
+   "name": "Liquid Metal Aluminum Silver",
+   "tpu": "TPU-6200",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "40% 20%",
+   "tint": "#B4B8BC"
+  },
+  {
+   "name": "Aluminum Space Silver",
+   "tpu": "TPU-6400",
+   "category": "Satin & Matte",
+   "sprite": 5,
+   "pos": "60% 20%",
+   "tint": "#A9AEB2"
+  },
+  {
+   "name": "Liquid Metal Silver",
+   "tpu": "TPU-6209",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "80% 20%",
+   "tint": "#C0C4C8"
+  },
+  {
+   "name": "Matte Liquid Metal Space Silver",
+   "tpu": "TPU-6409",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "100% 20%",
+   "tint": "#9A9EA2"
+  },
+  {
+   "name": "Liquid Metal Gunsmoke Grey",
+   "tpu": "TPU-6207",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "0% 40%",
+   "tint": "#6E7276"
+  },
+  {
+   "name": "Liquid Metal Mousse White",
+   "tpu": "TPU-214",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "20% 40%",
+   "tint": "#DCDCD8"
+  },
+  {
+   "name": "Liquid Metallic Titanlum Silver",
+   "tpu": "TPU-207",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "40% 40%",
+   "tint": "#A8ACB0"
+  },
+  {
+   "name": "Liquid Metal Interstellar Blue",
+   "tpu": "TPU-6213",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "60% 40%",
+   "tint": "#2E4A6E"
+  },
+  {
+   "name": "Liquid Metal Cherry Red",
+   "tpu": "TPU-217",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "80% 40%",
+   "tint": "#9E1C2A"
+  },
+  {
+   "name": "Liquid Shadow Gold",
+   "tpu": "TPU-6212",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "100% 40%",
+   "tint": "#8E7A4A"
+  },
+  {
+   "name": "Liquid Metal Coffee",
+   "tpu": "TPU-6211",
+   "category": "Liquid Metal",
+   "sprite": 5,
+   "pos": "0% 60%",
+   "tint": "#5A4638"
+  },
+  {
+   "name": "Battle Green",
+   "tpu": "TPU-2315",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "20% 60%",
+   "tint": "#4A5A3A"
+  },
+  {
+   "name": "Carbon Grey Black",
+   "tpu": "TPU-111",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "40% 60%",
+   "tint": "#3A3C40"
+  },
+  {
+   "name": "Carbon Fiber Black",
+   "tpu": "TPU-2501",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "60% 60%",
+   "tint": "#1B1D20"
+  },
+  {
+   "name": "Transparent Carbon Fiber",
+   "tpu": "TPU-999",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "80% 60%",
+   "tint": "#2A2C2E"
+  },
+  {
+   "name": "Solid Carbon Fiber Black",
+   "tpu": "TPU-666",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "100% 60%",
+   "tint": "#141618"
+  },
+  {
+   "name": "Matte Carbon Fiber Black",
+   "tpu": "TPU-888",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "0% 80%",
+   "tint": "#1A1C1E"
+  },
+  {
+   "name": "Gloss Ghost Aircraft",
+   "tpu": "TPU-2795",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "20% 80%",
+   "tint": "#8E9298"
+  },
+  {
+   "name": "Gloss Forged Carbon Universe",
+   "tpu": "TPU-2796",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "40% 80%",
+   "tint": "#24262A"
+  },
+  {
+   "name": "Gloss Hexagonal Carbon Fiber",
+   "tpu": "TPU-2797",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "60% 80%",
+   "tint": "#202226"
+  },
+  {
+   "name": "Forged Carbon Red",
+   "tpu": "TPU-216",
+   "category": "Specialty",
+   "sprite": 5,
+   "pos": "80% 80%",
+   "tint": "#6A1C20"
+  },
+  {
+   "name": "Luminous Green(Glow in the Dark)",
+   "tpu": "TPU-777",
+   "category": "Glow",
+   "sprite": 5,
+   "pos": "100% 80%",
+   "tint": "#B6F0A8"
+  },
+  {
+   "name": "Luminous Blue(Glow in the Dark)",
+   "tpu": "TPU-778",
+   "category": "Glow",
+   "sprite": 5,
+   "pos": "0% 100%",
+   "tint": "#A8D8F0"
+  },
+  {
+   "name": "Matte Liquid Shadow Gold",
+   "tpu": "TPU-4994",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Matte Shadow Brown",
+   "tpu": "TPU-4995",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Matte AMG Desert",
+   "tpu": "TPU-4997",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Matte Liquid Combat Green",
+   "tpu": "TPU-4999",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Matte Chrome Steel Grey",
+   "tpu": "TPU-5098",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Matte Metal Space Grey",
+   "tpu": "TPU-5100",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Satin Liquid Metallic Blue",
+   "tpu": "TPU-5011",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Satin Shadow Blue",
+   "tpu": "TPU-5012",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Satin Liquid Metal Dragon Red",
+   "tpu": "TPU-5014",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  },
+  {
+   "name": "Oxide Red",
+   "tpu": "TPU-9900",
+   "category": "Satin & Matte",
+   "sprite": null,
+   "pos": null,
+   "tint": "linear-gradient(135deg,#2B2B31,#17171B)",
+   "pending": true
+  }
+ ]
+}
